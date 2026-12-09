@@ -124,6 +124,6 @@ Märkus: `sek_tagasi` arvutatakse eeldusel, et seade on töötanud katkestusteta
 
 Prototüüp arendusplaadil (12.11):
 
-| Temperatuuri vaade | Õhuniiskuse vaade |
-|---|---|
-| ![Temperatuuri vaade](media/12.11/IMG_2229.jpg) | ![Õhuniiskuse vaade](media/12.11/IMG_2230.jpg) |
+| Temperatuuri vaade | Õhuniiskuse vaade | Valmis |
+|---|---|---|
+| ![Temperatuuri vaade](media/12.11/IMG_2229.jpg) | ![Õhuniiskuse vaade](media/12.11/IMG_2230.jpg) | ![Valmis](media/02.12/IMG_2290.jpg) |
